@@ -28,31 +28,12 @@ Você pode baixar os arquivos ou clonar este repositório.
 Abra o arquivo index.html e altere:
 
 🐶 Nome do pet
-<h1>🐶 Nome: Aurora</h1>
 
 📞 Seu telefone
 
-Troque:
-
-+5561999999999
-
-
-pelo seu número real no formato internacional.
-
 💬 WhatsApp
 
-Troque:
-
-https://wa.me/5561999999999
-
-
-pelo seu número.
-
 📍 Localização
-
-Troque:
-
-https://maps.google.com/?q=-15.8391,-48.0203
 
 
 pelas coordenadas da sua casa (ou região).
