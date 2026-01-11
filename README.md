@@ -28,13 +28,9 @@ Você pode baixar os arquivos ou clonar este repositório.
 Abra o arquivo index.html e altere:
 
 🐶 Nome do pet
-
 📞 Seu telefone
-
 💬 WhatsApp
-
 📍 Localização
-
 
 pelas coordenadas da sua casa (ou região).
 
